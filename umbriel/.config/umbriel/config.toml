@@ -147,7 +147,7 @@ click_method = "clickfinger"
 "Mod+Alt+F" = { action = "spawn nautilus", repeat = false }
 "Mod+Alt+B" = { action = "spawn brave", repeat = false }
 "Mod+Alt+N" = { action = "spawn brave --incognito", repeat = false }
-"Mod+Alt+Y" = { action = "spawn ghostty -e spf", repeat = false }
+"Mod+Alt+Y" = { action = "spawn ghostty -e yazi", repeat = false }
 "Mod+Alt+D" = { action = "spawn discord", repeat = false }
 "Mod+Alt+Backslash" = { action = "spawn 1password", repeat = false }
 
