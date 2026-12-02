@@ -10,7 +10,6 @@ theme = TokyoNight
 # background-opacity = 0.8
 # theme = catppuccin-macchiato
 # font-family = Iosevka Nerd Font
-# font-family = Nordwand Mono
 font-size = 11
 mouse-hide-while-typing = true
 # background-opacity = 0.9
